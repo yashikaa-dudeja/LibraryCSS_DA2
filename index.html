@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Book Display</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Section 1 */
+        #lib {
+            background-color: #f3efe9;
+            font-family: "Palatino Linotype", serif;
+            font-size: 34px;
+            text-align: center;
+            text-transform: uppercase;
+            line-height: 55px;
+            padding: 14px;
+            letter-spacing: 1px;
+        }
+
+        .secName {
+            display: block;
+            font-family: "Trebuchet MS", sans-serif;
+            font-size: 18px;
+            text-transform: capitalize;
+            letter-spacing: 2px;
+        }
+
+        /* Search bar */
+        .searchBox {
+            margin: 22px 50px;
+            padding: 10px;
+            font-family: "Trebuchet MS", sans-serif;
+        }
+
+        .searchBox input {
+            width: 60%;
+            padding: 9px;
+            font-size: 14px;
+            border: 1px solid #bfa980;
+        }
+
+        /* Section 2 */
+        .book {
+            font-style: italic;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-decoration: underline;
+            background-color: #fffdf8;
+            color: #3e2f1c;
+            padding: 15px;
+            margin: 16px 50px;
+            display: flex;
+            gap: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 6px #d7c9b3;
+        }
+
+        .book img {
+            width: 100px;
+            height: 140px;
+            border: 1px solid #bfa980;
+        }
+
+        .wishBtn {
+            margin-top: 8px;
+            padding: 6px 10px;
+            font-size: 13px;
+            cursor: pointer;
+            background-color: #efe6d8;
+            border: 1px solid #bfa980;
+        }
+
+        #a1 { color: #6e2c00; }
+        #a2 { color: #784212; }
+        #b1 { color: #145a32; }
+        #b2 { color: #196f3d; }
+        #c1 { color: #512e5f; }
+        #c2 { color: #4a235a; }
+        #d1 { color: #7d6608; }
+        #d2 { color: #7e5109; }
+        #e1 { color: #1b4f72; }
+        #e2 { color: #154360; }
+
+        .highlight {
+            background-color: #fdf6e3;
+            margin: 22px 50px;
+            padding: 15px;
+            border-left: 6px solid #b7950b;
+            font-family: "Trebuchet MS", sans-serif;
+        }
+
+        .noteBox {
+            margin: 22px 50px;
+            padding: 15px;
+            background-color: #fbf7f0;
+            border-left: 5px solid #7d6608;
+            font-family: "Trebuchet MS", sans-serif;
+        }
+
+        /* Section 4 internal override */
+        #foot {
+            font-family: "Trebuchet MS", sans-serif;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Section 1 -->
+    <div id="lib" style="color: #5d4037;">
+        College Central Library
+        <span class="secName">Computer Science Section</span>
+    </div>
+
+    <!-- Banner -->
+    <img src="library.jpg" alt="Library"
+         style="width:100%; height:270px; object-fit:cover;">
+
+    <p style="text-align:center; font-style: italic; font-size: 22px; margin: 14px 0; color:#5d4037;">
+        “Knowledge grows when shared.”
+    </p>
+
+    <!-- Search -->
+    <div class="searchBox">
+        <input type="text" placeholder="Search by book title, author or subject">
+    </div>
+
+    <!-- Books -->
+    <div class="book">
+        <img src="book1.jpg" alt="Book">
+        <div>
+            Book Title: Fundamentals of Algorithms<br>
+            <span id="a1">Author: K. Sharma</span><br>
+            <span id="a2">Edition: Second</span><br>
+            Shelf: CS-A3<br>
+            Availability: Available<br>
+            <button class="wishBtn">Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="book">
+        <img src="book2.jpg" alt="Book">
+        <div>
+            Book Title: Operating Systems Basics<br>
+            <span id="b1">Author: A. Verma</span><br>
+            <span id="b2">Edition: First</span><br>
+            Shelf: CS-B1<br>
+            Availability: Issued<br>
+            <button class="wishBtn">Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="book">
+        <img src="book3.jpg" alt="Book">
+        <div>
+            Book Title: Database Management Systems<br>
+            <span id="c1">Author: R. Gupta</span><br>
+            <span id="c2">Edition: Fourth</span><br>
+            Shelf: CS-C2<br>
+            Availability: Available<br>
+            <button class="wishBtn">Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="book">
+        <img src="book1.jpg" alt="Book">
+        <div>
+            Book Title: Computer Networks<br>
+            <span id="d1">Author: S. Rao</span><br>
+            <span id="d2">Edition: Third</span><br>
+            Shelf: CS-D1<br>
+            Availability: Available<br>
+            <button class="wishBtn">Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="book">
+        <img src="book2.jpg" alt="Book">
+        <div>
+            Book Title: Software Engineering<br>
+            <span id="e1">Author: P. Mathur</span><br>
+            <span id="e2">Edition: Fifth</span><br>
+            Shelf: CS-E2<br>
+            Availability: Issued<br>
+            <button class="wishBtn">Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="highlight">
+        <b>Library Highlights</b><br>
+        • Quiet reading environment<br>
+        • Access to academic journals<br>
+        • Faculty-recommended books available
+    </div>
+
+    <div class="noteBox">
+        <b>Librarian’s Note</b><br>
+        Please return books on time and maintain discipline inside the library.
+    </div>
+
+    <hr>
+
+    <!-- Section 3 -->
+    <div class="status">
+        Availability Information<br><br>
+        • Books marked “Available” can be issued immediately<br>
+        • Issued books can be reserved at the circulation desk<br>
+        • Maximum 2 books per student
+    </div>
+
+    <p style="text-align:center; color:#5d4037; font-size:18px;">
+    Availability is updated every morning by the circulation desk.
+</p>
+
+
+    <!-- Section 4 -->
+    <div id="foot" style="text-align: center;">
+        <b>College Central Library</b><br><br>
+        Contact: library@college.edu<br>
+        Help Desk: +91-9876543210<br>
+        Location: Academic Block A, Ground Floor<br>
+        Working Hours: 9:00 AM – 6:00 PM (Mon–Fri)<br><br>
+        Please carry your college ID while issuing books.
+    </div>
+
+</body>
+</html>

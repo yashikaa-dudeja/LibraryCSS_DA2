@@ -1,0 +1,16 @@
+.status {
+    border-width: 2px;
+    border-style: solid;
+    padding: 28px 45px;
+    margin: 40px 35px;
+    font-weight: bold;
+    background-color: #f5efe6;
+    text-align: left;
+}
+
+#foot {
+    background-color: #ede7db;
+    color: #3e2723;
+    text-align: left;
+    text-decoration: none;
+}
